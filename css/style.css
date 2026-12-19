@@ -321,3 +321,70 @@ footer {
   text-align: right;
   color: var(--muted);
 }
+/* ---------- Products page ---------- */
+.page-header {
+  padding-bottom: 10px;
+}
+
+.breadcrumb {
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.breadcrumb a {
+  color: var(--primary);
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.page-header h1 {
+  font-size: 34px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box input {
+  width: 260px;
+  padding: 10px 14px;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-box input:focus {
+  outline: 2px solid var(--primary);
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  background-color: var(--surface);
+  border: 1px solid var(--primary);
+}
+
+.filters button:hover,
+.filters button.active {
+  background-color: var(--primary);
+}

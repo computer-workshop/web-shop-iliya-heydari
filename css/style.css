@@ -67,3 +67,69 @@ button:hover {
   background-color: var(--primary-dark);
   transform: scale(1.05);
 }
+/* ---------- Header ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  background-color: var(--surface);
+  border-bottom: 2px solid var(--primary);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo img {
+  height: 44px;
+  width: 44px;
+  border-radius: 8px;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: var(--primary-dark);
+}
+
+nav a.active {
+  background-color: var(--primary);
+}
+
+.cart-icon {
+  position: relative;
+  font-size: 26px;
+}
+
+#cart-count {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

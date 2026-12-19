@@ -635,3 +635,19 @@ th {
     align-items: flex-start;
   }
 }
+/* ---------- Responsive fixes ---------- */
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+.product-detail img,
+.cart-item img {
+  max-width: 100%;
+}
+
+.order-summary,
+#cart-items {
+  min-width: 0;
+}

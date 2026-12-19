@@ -1,0 +1,69 @@
+/* ---------- Variables ---------- */
+:root {
+  --bg: #0d0a14;
+  --surface: #1a1426;
+  --primary: #8b3dff;
+  --primary-dark: #6a22d6;
+  --accent: #ff4d8d;
+  --text: #f2eefc;
+  --muted: #a79fbf;
+  --font: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Shared layout ---------- */
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+section h2 {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+.btn,
+button {
+  background-color: var(--primary);
+  color: var(--text);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover,
+button:hover {
+  background-color: var(--primary-dark);
+  transform: scale(1.05);
+}

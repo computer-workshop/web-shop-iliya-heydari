@@ -575,3 +575,79 @@ th {
   display: inline-block;
   margin: 20px 8px 0;
 }
+/* ---------- Orders page ---------- */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+#orders-empty {
+  display: none;
+}
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .advantage-list {
+    flex-direction: column;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+
+  .footer-info {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* ---------- Responsive fixes ---------- */
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+.product-detail img,
+.cart-item img {
+  max-width: 100%;
+}
+
+.order-summary,
+#cart-items {
+  min-width: 0;
+}

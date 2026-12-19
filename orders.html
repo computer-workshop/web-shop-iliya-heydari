@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | JESIX Store</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="JESIX Store logo">
+      <span>JESIX Store</span>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      <li><a href="orders.html" class="active">My Orders</a></li>
+      </ul>
+    </nav>
+
+    <a href="cart.html" class="cart-icon">🛒<span id="cart-count">2</span></a>
+  </header>
+
+  <main>
+        <section class="page-header">
+      <h1>My Orders</h1>
+    </section>
+
+    <section>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Items</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="orders-list">
+            <tr>
+              <td>JX-1001</td>
+              <td>2026-12-05</td>
+              <td>Xbox Series X 1TB x1</td>
+              <td>125,000,000 Toman</td>
+            </tr>
+            <tr>
+              <td>JX-1002</td>
+              <td>2026-12-12</td>
+              <td>EA SPORTS FC 26 x1, Sony DualSense Wireless Controller x2</td>
+              <td>22,650,000 Toman</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="orders-empty">
+        <p>You have not placed any orders yet.</p>
+        <a href="products.html" class="btn">Go to Products</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="orders.html">My Orders</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-info">
+      <p>&copy; 2026 JESIX Store. All rights reserved.</p>
+      <p>Built by Iliya Heydari - Student ID: 405521243</p>
+      <p><a href="https://github.com/iliya-heydari" target="_blank" rel="noopener">GitHub Profile</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

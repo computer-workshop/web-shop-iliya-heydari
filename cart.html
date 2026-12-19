@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cart | JESIX Store</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="JESIX Store logo">
+      <span>JESIX Store</span>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="orders.html">My Orders</a></li>
+      </ul>
+    </nav>
+
+    <a href="cart.html" class="cart-icon">🛒<span id="cart-count">2</span></a>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Shopping Cart</h1>
+      <a href="products.html" class="back-link">&larr; Continue Shopping</a>
+    </section>
+
+    <section class="cart-layout">
+
+      <div id="cart-items">
+
+        <div class="cart-item" data-id="5">
+          <img src="images/witcher-3.jpg" alt="The Witcher 3 Wild Hunt Complete Edition">
+          <h3>The Witcher 3: Wild Hunt Complete Edition</h3>
+          <p class="unit-price">4,240,000 Toman</p>
+          <div class="quantity">
+            <button type="button">-</button>
+            <span>1</span>
+            <button type="button">+</button>
+          </div>
+          <p class="item-total">4,240,000 Toman</p>
+          <button type="button" class="remove">Remove</button>
+        </div>
+
+        <div class="cart-item" data-id="11">
+          <img src="images/razer-kraken-v3-x.jpg" alt="Razer Kraken V3 X Gaming Headset">
+          <h3>Razer Kraken V3 X Gaming Headset</h3>
+          <p class="unit-price">5,700,000 Toman</p>
+          <div class="quantity">
+            <button type="button">-</button>
+            <span>2</span>
+            <button type="button">+</button>
+          </div>
+          <p class="item-total">11,400,000 Toman</p>
+          <button type="button" class="remove">Remove</button>
+        </div>
+
+      </div>
+
+      <div id="cart-empty">
+        <p>Your cart is empty.</p>
+        <a href="products.html" class="btn">Go to Products</a>
+      </div>
+
+      <div class="order-summary">
+        <h2>Order Summary</h2>
+        <p>Subtotal: <span>24,300,000 Toman</span></p>
+        <p>Discount: <span>-8,660,000 Toman</span></p>
+        <p>Shipping: <span>200,000 Toman</span></p>
+        <p class="final">Total: <span id="cart-total">15,840,000 Toman</span></p>
+        <a href="payment.html" class="btn">Checkout</a>
+      </div>
+
+    </section>
+     </main>
+
+  <footer>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="orders.html">My Orders</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-info">
+      <p>&copy; 2026 JESIX Store. All rights reserved.</p>
+      <p>Built by Iliya Heydari - Student ID: 405521243</p>
+      <p><a href="https://github.com/iliya-heydari" target="_blank" rel="noopener">GitHub Profile</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -388,3 +388,72 @@ footer {
 .filters button.active {
   background-color: var(--primary);
 }
+/* ---------- Product details ---------- */
+.product-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.product-detail img {
+  width: 100%;
+  max-width: 450px;
+  background-color: #fff;
+  border-radius: 12px;
+}
+
+.product-info {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.product-info h1 {
+  font-size: 30px;
+}
+
+.product-info .price span {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.stock {
+  color: var(--primary);
+}
+
+select,
+input[type="number"] {
+  padding: 8px;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.product-extra p {
+  max-width: 800px;
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--surface);
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--bg);
+}
+
+th {
+  width: 30%;
+  color: var(--primary);
+}

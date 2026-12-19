@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>payment | JESIX Store</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="JESIX Store logo">
+      <span>JESIX Store</span>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="orders.html">My Orders</a></li>
+      </ul>
+    </nav>
+
+    <a href="cart.html" class="cart-icon">🛒<span id="cart-count">2</span></a>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Checkout</h1>
+    </section>
+
+    <section>
+      <form id="payment-form" action="success.html" method="get">
+
+        <label for="name">Full name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Phone number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="province">Province:</label>
+        <select id="province" name="province" required>
+          <option value="">Choose a province</option>
+          <option>Tehran</option>
+          <option>Isfahan</option>
+          <option>Fars</option>
+          <option>Khorasan Razavi</option>
+          <option>Other</option>
+        </select>
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" rows="4" required></textarea>
+
+        <label for="postal">Postal code (10 digits):</label>
+        <input type="text" id="postal" name="postal" minlength="10" maxlength="10" required>
+
+        <p>Shipping method:</p>
+        <label><input type="radio" name="shipping" value="standard" checked required> Standard (3-5 days)</label>
+        <label><input type="radio" name="shipping" value="express"> Express (1-2 days)</label>
+
+        <button type="submit">Place Order</button>
+
+      </form>
+    </section>
+    
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="orders.html">My Orders</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-info">
+      <p>&copy; 2026 JESIX Store. All rights reserved.</p>
+      <p>Built by Iliya Heydari - Student ID: 405521243</p>
+      <p><a href="https://github.com/iliya-heydari" target="_blank" rel="noopener">GitHub Profile</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

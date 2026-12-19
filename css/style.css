@@ -575,3 +575,11 @@ th {
   display: inline-block;
   margin: 20px 8px 0;
 }
+/* ---------- Orders page ---------- */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+#orders-empty {
+  display: none;
+}

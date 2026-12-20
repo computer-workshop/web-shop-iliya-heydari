@@ -33,49 +33,21 @@
       <a href="products.html" class="back-link">&larr; Continue Shopping</a>
     </section>
 
-    <section class="cart-layout">
+        <section class="cart-layout">
 
-      <div id="cart-items">
-
-        <div class="cart-item" data-id="5">
-          <img src="images/witcher-3.jpg" alt="The Witcher 3 Wild Hunt Complete Edition">
-          <h3>The Witcher 3: Wild Hunt Complete Edition</h3>
-          <p class="unit-price">4,240,000 Toman</p>
-          <div class="quantity">
-            <button type="button">-</button>
-            <span>1</span>
-            <button type="button">+</button>
-          </div>
-          <p class="item-total">4,240,000 Toman</p>
-          <button type="button" class="remove">Remove</button>
-        </div>
-
-        <div class="cart-item" data-id="11">
-          <img src="images/razer-kraken-v3-x.jpg" alt="Razer Kraken V3 X Gaming Headset">
-          <h3>Razer Kraken V3 X Gaming Headset</h3>
-          <p class="unit-price">5,700,000 Toman</p>
-          <div class="quantity">
-            <button type="button">-</button>
-            <span>2</span>
-            <button type="button">+</button>
-          </div>
-          <p class="item-total">11,400,000 Toman</p>
-          <button type="button" class="remove">Remove</button>
-        </div>
-
-      </div>
+      <div id="cart-items"></div>
 
       <div id="cart-empty">
         <p>Your cart is empty.</p>
         <a href="products.html" class="btn">Go to Products</a>
       </div>
 
-      <div class="order-summary">
+      <div class="order-summary" id="order-summary">
         <h2>Order Summary</h2>
-        <p>Subtotal: <span>24,300,000 Toman</span></p>
-        <p>Discount: <span>-8,660,000 Toman</span></p>
-        <p>Shipping: <span>200,000 Toman</span></p>
-        <p class="final">Total: <span id="cart-total">15,840,000 Toman</span></p>
+        <p>Subtotal: <span id="cart-subtotal">0 Toman</span></p>
+        <p>Discount: <span>0 Toman</span></p>
+        <p>Shipping: <span>Free</span></p>
+        <p class="final">Total: <span id="cart-total">0 Toman</span></p>
         <a href="payment.html" class="btn">Checkout</a>
       </div>
 
@@ -100,5 +72,5 @@
     </div>
   </footer>
 
-<script src="js/storage.js"></script><script src="js/menu.js"></script></body>
+<script src="js/storage.js"></script><script src="js/menu.js"></script><script src="js/cart.js"></script></body>
 </html>

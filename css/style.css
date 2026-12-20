@@ -678,3 +678,18 @@ textarea {
     align-items: center;
   }
 }
+/* ---------- Cart states ---------- */
+.hidden {
+  display: none !important;
+}
+
+#cart-empty.active {
+  display: block;
+}
+#cart-empty p {
+  margin-bottom: 14px;
+}
+
+#cart-empty .btn {
+  display: inline-block;
+}

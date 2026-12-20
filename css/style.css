@@ -705,3 +705,9 @@ textarea {
 #orders-empty .btn {
   display: inline-block;
 }
+/* ---------- Search ---------- */
+#no-results {
+  padding: 20px 0;
+  color: var(--muted);
+  font-size: 18px;
+}

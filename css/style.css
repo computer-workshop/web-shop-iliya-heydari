@@ -693,3 +693,15 @@ textarea {
 #cart-empty .btn {
   display: inline-block;
 }
+/* ---------- Orders state ---------- */
+#orders-empty.active {
+  display: block;
+}
+
+#orders-empty p {
+  margin-bottom: 14px;
+}
+
+#orders-empty .btn {
+  display: inline-block;
+}

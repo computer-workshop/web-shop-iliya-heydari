@@ -21,4 +21,19 @@ No installation is needed. Download or clone the repository and open `index.html
 
 ## Notes
 - The store sells gaming products with a purple and black theme.
-- Everything in this phase is static. Buttons such as "Add to Cart", the search bar and the category buttons will work in Phase 2 with JavaScript.
+
+## Phase 2 (JavaScript)
+
+- **Live website:** https://computer-workshop.github.io/web-shop-iliya-heydari/
+- Hamburger menu on small screens
+- Add to cart from the product cards (the cart is saved in localStorage)
+- Cart page: change quantity, remove items, total price
+- Product details page filled with the clicked product
+- Checkout saves the order and "My Orders" shows the saved orders
+- Product search by name
+
+The JavaScript files are in the `js/` folder. `storage.js` is shared by all pages.
+
+## Deployment
+
+The website is deployed with GitHub Pages from the `main` branch (root folder).

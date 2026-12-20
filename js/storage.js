@@ -29,3 +29,24 @@ function updateCartCount() {
 
 // Run on every page load
 updateCartCount();
+// Add a product to the cart (or increase its quantity)
+function addProductToCart(product, qty) {
+  const cart = getCart();
+  const item = cart.find(function (p) {
+    return p.id === product.id;
+  });
+
+  if (item) {
+    item.qty += qty;
+  } else {
+    cart.push({
+      id: product.id,
+      name: product.name,
+      price: product.price,
+      image: product.image,
+      qty: qty
+    });
+  }
+
+  saveCart(cart);
+}

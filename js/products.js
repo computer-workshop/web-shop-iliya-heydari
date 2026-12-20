@@ -16,3 +16,17 @@ for (const card of cards) {
     addProductToCart(getCardProduct(card), 1);
   });
 }
+// When a card link (image or name) is clicked, remember the product
+for (const card of cards) {
+  for (const link of card.querySelectorAll("a")) {
+    link.addEventListener("click", function () {
+      const product = getCardProduct(card);
+      product.description = card.querySelector(".description").textContent;
+
+      const oldPrice = card.querySelector("del");
+      product.oldPrice = oldPrice ? oldPrice.textContent : "";
+
+      localStorage.setItem("selectedProduct", JSON.stringify(product));
+    });
+  }
+}
